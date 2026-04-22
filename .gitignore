@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.example
+*.jpeg
+server/uploads/
+server/outputs/
+client/build/
+.DS_Store
+*.log
